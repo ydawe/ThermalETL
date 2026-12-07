@@ -7,7 +7,7 @@
     55.5
   ],
   "h3_resolution": 6,
-  "generated_at": "2026-11-30T17:01:53+00:00",
+  "generated_at": "2026-12-07T17:06:00+00:00",
   "etl_version": "0.1.0",
   "data_source": "firms",
   "synthetic": false,
@@ -69,15 +69,15 @@
     "region"
   ],
   "counts": {
-    "detections_modis": 37635,
+    "detections_modis": 37834,
     "detections_viirs": 102659,
-    "hexes": 8978,
-    "monthly_rows": 34048
+    "hexes": 8988,
+    "monthly_rows": 34142
   },
   "k_level_counts": {
     "hex": 345,
-    "region": 92114,
-    "res4": 12919,
+    "region": 92232,
+    "res4": 12921,
     "res5": 2358
   },
   "regional_k": {
